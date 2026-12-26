@@ -1,7 +1,7 @@
 {
   "name": "Chấm Công & Ra Lò",
   "short_name": "Chấm Công",
-  "description": "Ứng dụng quản lý chấm công 31 ngày và ra lò (L1-L20) chạy offline.",
+  "description": "Chấm công nam 170k, nữ 150k (hỗ trợ 4,5), tiền tăng ca tự thêm dấu phẩy, và bảng Ra Lò tự chọn ngày, đơn giá mặc định 900,000 có dấu phẩy.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -10,13 +10,13 @@
   "theme_color": "#0f172a",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%23f59e0b'/%3E%3Cpath d='M96 36c-6 22-36 38-36 72a36 36 0 0072 0c0-20-12-34-20-44-2 10-8 14-12 16 4-16-2-32-4-44z' fill='%23ffffff'/%3E%3C/svg%3E",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%23f59e0b'/%3E%3Ctext x='96' y='125' font-size='100' text-anchor='middle'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E",
       "sizes": "192x192",
       "type": "image/svg+xml",
       "purpose": "any maskable"
     },
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='108' fill='%23f59e0b'/%3E%3Cpath d='M256 96c-16 58-96 102-96 192a96 96 0 00192 0c0-54-32-90-54-118-5 26-22 38-32 42 10-42-5-86-10-116z' fill='%23ffffff'/%3E%3C/svg%3E",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='108' fill='%23f59e0b'/%3E%3Ctext x='256' y='340' font-size='260' text-anchor='middle'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E",
       "sizes": "512x512",
       "type": "image/svg+xml",
       "purpose": "any maskable"

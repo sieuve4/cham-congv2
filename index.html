@@ -8,60 +8,72 @@
 <link rel="manifest" href="./manifest.json"/>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#f1f5f9;color:#0f172a;padding-bottom:24px}
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#f1f5f9;color:#0f172a;padding-bottom:28px}
 header{background:#0f172a;color:#fff;padding:12px;position:sticky;top:0;z-index:40}
 .htop{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:8px}
 .bico{width:34px;height:34px;border-radius:8px;background:#f59e0b;display:flex;align-items:center;justify-content:center;font-size:18px}
 .brand h1{margin:0;font-size:15px}
 .brand p{margin:2px 0 0;font-size:11px;color:#94a3b8}
-input[type=month]{background:#1e293b;border:1px solid #334155;color:#fff;padding:6px 8px;border-radius:8px;font-size:13px;color-scheme:dark}
+.mpick{background:#1e293b;color:#fff;border:1px solid #334155;border-radius:8px;padding:6px 10px;font-size:13px;font-weight:700;color-scheme:dark}
 .tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
 .tabs button{border:0;border-radius:8px;padding:9px;font-size:13px;font-weight:700;background:#1e293b;color:#cbd5e1;cursor:pointer}
 .tabs button.active{background:#f59e0b;color:#0f172a}
 .acts{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
-.acts button{border:0;border-radius:7px;padding:7px 2px;font-size:11px;font-weight:700;color:#fff;cursor:pointer}
+.acts button{border:0;border-radius:7px;padding:8px 2px;font-size:11px;font-weight:700;color:#fff;cursor:pointer}
 .be{background:#2563eb}.bi{background:#334155}.bc{background:#059669}.bp{background:#f8fafc;color:#0f172a!important}
-.wrap{padding:10px;max-width:1100px;margin:auto}
+.wrap{padding:10px;max-width:1180px;margin:auto}
 .card{background:#fff;border-radius:12px;border:1px solid #e2e8f0;overflow:hidden;margin-bottom:12px}
-.ch{padding:10px 12px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2e8f0}
+.ch{padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #e2e8f0;flex-wrap:wrap}
 .ch h2{margin:0;font-size:14px}.ch p{margin:2px 0 0;font-size:11px;color:#64748b}
-.bclr{background:#fff1f2;color:#be123c;border:1px solid #fecdd3;padding:5px 9px;border-radius:7px;font-size:11px;font-weight:700;cursor:pointer}
+.bgrp{display:flex;gap:6px}
+.baddTop{background:#0f766e;color:#fff;border:0;padding:6px 10px;border-radius:7px;font-size:11px;font-weight:700;cursor:pointer}
+.bclr{background:#fff1f2;color:#be123c;border:1px solid #fecdd3;padding:6px 9px;border-radius:7px;font-size:11px;font-weight:700;cursor:pointer}
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px}
 th,td{border-bottom:1px solid #e2e8f0;border-right:1px solid #e2e8f0;padding:5px 4px;text-align:center;vertical-align:middle}
 th{font-size:10px;font-weight:800;text-transform:uppercase;color:#fff;padding:7px 5px;white-space:nowrap}
-.t1{background:#0f172a}.t2{background:#1e3a8a}.t3{background:#9f1239}.t4{background:#b45309}.t5{background:#334155}.t6{background:#065f46}.t7{background:#475569}.t8{background:#c2410c}
-.sub th{font-size:10px;font-weight:600;text-transform:none;color:#334155;background:#f8fafc;padding:4px}
-.st{position:sticky;left:0;z-index:10;background:#fff;font-weight:800;min-width:44px;border-right:2px solid #cbd5e1}
+.subth th{background:#f8fafc;color:#475569;font-size:10px;font-weight:700;text-transform:none;padding:4px}
+.t1{background:#0f172a}.t-nam{background:#1e3a8a}.t-nu{background:#9f1239}.t-tc{background:#b45309}.t-cur{background:#1e293b}.t-tot{background:#0f766e}.t-note{background:#334155}
+.st{position:sticky;left:0;z-index:10;background:#fff;font-weight:800;min-width:36px;border-right:2px solid #cbd5e1}
 thead .st{z-index:15}
 tr:nth-child(even) td,tr:nth-child(even) .st{background:#f8fafc}
-td input,td select{width:100%;padding:7px 5px;border:1px solid #cbd5e1;border-radius:6px;font-size:14px;font-weight:600;text-align:center;background:#fff}
-.cn{min-width:78px}.co{min-width:98px}.cc{min-width:74px}.ct{min-width:96px;font-weight:800;color:#065f46;text-align:right;padding-right:6px}.cg{min-width:120px}.cg input,.cw input{text-align:left;font-weight:400}.cw{min-width:120px}.ck{min-width:82px}.ca{min-width:62px}
-.badd{background:#ffedd5;color:#c2410c;border:1px solid #fdba74;border-radius:6px;padding:5px 7px;font-size:11px;font-weight:800;cursor:pointer}
+td input,td select{width:100%;padding:7px 6px;border:1px solid #cbd5e1;border-radius:6px;font-size:14px;font-weight:600;background:#fff}
+.cq{min-width:95px}.cq input{text-align:center}
+.cm{min-width:128px}.cm input{text-align:right;padding-right:8px}
+.cd{min-width:136px}.cd input{text-align:center;padding:6px 4px;font-size:13px}
+.clo{min-width:96px}.clo select{text-align:center;font-weight:700}
+.cnm{min-width:140px}.cnm input{text-align:left;font-weight:500}
+.ccur{min-width:78px}.ccur select{text-align:center;font-weight:800;padding:6px 2px}
+.ccur select.cur-lak{background:#f0fdfa;color:#0f766e;border-color:#5eead4}
+.ccur select.cur-vnd{background:#eff6ff;color:#1d4ed8;border-color:#93c5fd}
+.ct{min-width:118px;font-weight:800;text-align:right;padding-right:8px;color:#0f766e;white-space:nowrap}
+.cnote{min-width:130px}.cnote input{text-align:left;font-weight:500}
+.ca{min-width:96px;white-space:nowrap}
+.baddLo{background:#fff7ed;color:#c2410c;border:1px solid #fdba74;border-radius:6px;padding:5px 7px;font-size:11px;font-weight:800;cursor:pointer;margin-right:4px}
 .bdel{background:#fee2e2;color:#b91c1c;border:1px solid #fca5a5;border-radius:6px;padding:5px 7px;font-size:11px;font-weight:800;cursor:pointer}
-.sg{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:10px}
-@media(min-width:640px){.sg{grid-template-columns:repeat(4,1fr)}.fg{grid-template-columns:1fr 1fr!important}}
-.sb{border-radius:9px;padding:9px;border:1px solid #e2e8f0;background:#f8fafc}
-.sb.b{background:#eff6ff;border-color:#bfdbfe}.sb.r{background:#fff1f2;border-color:#fecdd3}.sb.a{background:#fffbeb;border-color:#fde68a}.sb.g{background:#ecfdf5;border-color:#a7f3d0}
-.sl{font-size:11px;color:#64748b;font-weight:700}.sv{font-size:16px;font-weight:800;margin-top:3px}
-.fg{display:grid;grid-template-columns:1fr;gap:8px;padding:0 10px 12px}
-.fc{border-radius:10px;padding:11px;color:#fff}
-.fl{background:linear-gradient(135deg,#0f766e,#065f46)}.fv{background:linear-gradient(135deg,#1d4ed8,#1e3a8a)}
-.ft{font-size:11px;font-weight:700;opacity:.9}.fm{font-size:20px;font-weight:800;margin:4px 0}.fd{font-size:11px;opacity:.9}
+.fg{display:grid;grid-template-columns:1fr;gap:8px;padding:12px}
+@media(min-width:600px){.fg{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:900px){.fg{grid-template-columns:repeat(4,1fr)}}
+.fc{border-radius:10px;padding:12px;color:#fff}
+.fc-cc-l{background:linear-gradient(135deg,#0f766e,#065f46)}
+.fc-cc-v{background:linear-gradient(135deg,#1d4ed8,#1e3a8a)}
+.fc-rl-l{background:linear-gradient(135deg,#c2410c,#9a3412)}
+.fc-rl-v{background:linear-gradient(135deg,#4f46e5,#3730a3)}
+.ft{font-size:11px;font-weight:700;opacity:.9}.fm{font-size:18px;font-weight:800;margin:4px 0}.fd{font-size:11px;opacity:.92;line-height:1.4}
 .hide{display:none!important}
-@media print{.tabs,.acts,.bclr,.badd,.bdel{display:none!important}header,.st{position:static}.tw{overflow:visible}body{background:#fff;padding:0}}
+@media print{.tabs,.acts,.bgrp,.baddLo,.bdel,.ca-col{display:none!important}header,.st{position:static}.tw{overflow:visible}body{background:#fff;padding:0}}
 </style>
 </head>
 <body>
 <header>
   <div class="htop">
-    <div class="brand"><div class="bico">🔥</div><div><h1>Chấm Công & Ra Lò</h1><p>Nam 170k • Nữ 150k (hỗ trợ 4,5) • Ra lò 900k</p></div></div>
-    <input type="month" id="mp"/>
+    <div class="brand"><div class="bico">🔥</div><div><h1>Chấm Công & Ra Lò</h1><p>Nam 170k • Nữ 150k (hỗ trợ 4,5) • Ra lò 900,000</p></div></div>
+    <input type="month" id="mPick" class="mpick" onchange="chMonth(this.value)"/>
   </div>
   <div class="tabs">
-    <button id="tCC" class="active" onclick="sw(1)">📋 Chấm Công (31 ngày)</button>
-    <button id="tRL" onclick="sw(0)">🔥 Ra Lò (31 ngày)</button>
+    <button id="tCC" class="active" onclick="sw('cc')">📋 Chấm Công (<span id="ccDays">31</span> ngày)</button>
+    <button id="tRL" onclick="sw('rl')">🔥 Ra Lò (<span id="rlCntTop">0</span> lò)</button>
   </div>
   <div class="acts">
     <button class="be" onclick="exJ()">📤 Xuất JSON</button>
@@ -71,67 +83,355 @@ td input,td select{width:100%;padding:7px 5px;border:1px solid #cbd5e1;border-ra
     <input type="file" id="imp" accept=".json" class="hide" onchange="imJ(event)"/>
   </div>
 </header>
+
 <div class="wrap">
   <section class="card" id="sCC">
-    <div class="ch"><div><h2 id="hCC">Bảng Chấm Công 31 Ngày</h2><p>Gõ số công (VD: 4 hoặc 4,5). Tự lưu trên máy.</p></div><button class="bclr" onclick="clrCC()">Xóa trắng</button></div>
+    <div class="ch">
+      <div><h2>Bảng Chấm Công (<span id="ccTitle">12/2026</span>)</h2><p>Gõ số công (VD: 4 hoặc 4,5). Tiền tăng ca tự thêm dấu phẩy khi gõ.</p></div>
+      <div class="bgrp">
+        <button class="bclr" onclick="clrCC()">Xóa trắng</button>
+      </div>
+    </div>
     <div class="tw"><table>
       <thead>
-        <tr><th class="t1 st">Ngày</th><th class="t2">Công nhân Nam</th><th class="t3">Công nhân Nữ</th><th class="t4">Tiền tăng ca</th><th class="t5">Loại tiền</th><th class="t6">Thành tiền</th><th class="t7">Ghi chú</th></tr>
-        <tr class="sub"><th class="st">01–31</th><th>170,000 / công</th><th>150,000 / công</th><th>Tự nhập</th><th>LAK / VND</th><th>Tự tính</th><th>Tùy chọn</th></tr>
+        <tr>
+          <th class="t1 st">Ngày</th>
+          <th class="t-nam">CÔNG NHÂN NAM</th>
+          <th class="t-nu">CÔNG NHÂN NỮ</th>
+          <th class="t-tc">TIỀN TĂNG CA</th>
+          <th class="t-cur">LOẠI TIỀN</th>
+          <th class="t-tot">THÀNH TIỀN</th>
+          <th class="t-note">GHI CHÚ</th>
+        </tr>
+        <tr class="subth">
+          <th class="st">01–<span id="ccSubMax">31</span></th>
+          <th>170,000 / công</th>
+          <th>150,000 / công</th>
+          <th>Tự nhập</th>
+          <th>LAK / VND</th>
+          <th>Tự tính</th>
+          <th>Tùy chọn</th>
+        </tr>
       </thead>
       <tbody id="bCC"></tbody>
     </table></div>
   </section>
+
   <section class="card hide" id="sRL">
-    <div class="ch"><div><h2 id="hRL">Bảng Ra Lò 31 Ngày (L1–L20)</h2><p>Mặc định 900,000/lò. Bấm + nếu 1 ngày nhiều lò.</p></div><button class="bclr" onclick="clrRL()">Xóa trắng</button></div>
+    <div class="ch">
+      <div><h2>Bảng Ra Lò (<span id="rlTitle">12/2026</span>)</h2><p>Mặc định <b>900,000/lò</b>. Ngày tự chọn vì không phải ngày nào cũng có lò. Bấm <b>+ Lò</b> để thêm dòng cùng ngày.</p></div>
+      <div class="bgrp">
+        <button class="baddTop" onclick="addRL()">+ Thêm dòng</button>
+        <button class="bclr" onclick="clrRL()">Xóa trắng</button>
+      </div>
+    </div>
     <div class="tw"><table>
-      <thead><tr><th class="t1 st">Ngày</th><th class="t8">Tên lò</th><th class="t2">Tên người làm</th><th class="t4">Đơn giá</th><th class="t5">Loại tiền</th><th class="t7">Ghi chú</th><th class="t6">Thêm</th></tr></thead>
+      <thead>
+        <tr>
+          <th class="t1 st">#</th>
+          <th class="t1">NGÀY</th>
+          <th class="t-nam">TÊN LÒ</th>
+          <th class="t-nam">TÊN NGƯỜI LÀM</th>
+          <th class="t-tc">ĐƠN GIÁ</th>
+          <th class="t-cur">LOẠI TIỀN</th>
+          <th class="t-note">GHI CHÚ</th>
+          <th class="t-tot ca-col">THÊM / XÓA</th>
+        </tr>
+      </thead>
       <tbody id="bRL"></tbody>
     </table></div>
   </section>
+
   <section class="card">
-    <div class="ch"><div><h2>📊 Thống Kê Tổng Hợp Tháng</h2><p>Tách bạch rõ 2 quỹ LAK và VND</p></div></div>
-    <div class="sg">
-      <div class="sb b"><div class="sl">Tổng công Nam</div><div class="sv" id="sNam">0</div></div>
-      <div class="sb r"><div class="sl">Tổng công Nữ</div><div class="sv" id="sNu">0</div></div>
-      <div class="sb a"><div class="sl">Tổng số lò ra</div><div class="sv" id="sK">0 lò</div></div>
-      <div class="sb g"><div class="sl">Ngày có chấm công</div><div class="sv" id="sD">0 ngày</div></div>
-    </div>
+    <div class="ch"><div><h2>📊 Tổng Hợp Tháng (<span id="sumTitle">12/2026</span>)</h2><p>Tách riêng theo mục Chấm Công / Ra Lò và đơn vị tiền LAK / VND</p></div></div>
     <div class="fg">
-      <div class="fc fl"><div class="ft">QUỸ LAK (Kíp Lào)</div><div class="fm" id="lTot">0 LAK</div><div class="fd" id="lDet">Chấm công: 0 • Ra lò: 0</div></div>
-      <div class="fc fv"><div class="ft">QUỸ VND (Việt Nam Đồng)</div><div class="fm" id="vTot">0 VND</div><div class="fd" id="vDet">Chấm công: 0 • Ra lò: 0</div></div>
+      <div class="fc fc-cc-l"><div class="ft">CHẤM CÔNG (LAK)</div><div class="fm" id="ccLak">0 LAK</div><div class="fd" id="ccLakSub">Nam: 0 • Nữ: 0 • TC: 0</div></div>
+      <div class="fc fc-cc-v"><div class="ft">CHẤM CÔNG (VND)</div><div class="fm" id="ccVnd">0 VND</div><div class="fd" id="ccVndSub">Nam: 0 • Nữ: 0 • TC: 0</div></div>
+      <div class="fc fc-rl-l"><div class="ft">RA LÒ (LAK)</div><div class="fm" id="rlLak">0 LAK</div><div class="fd" id="rlLakSub">0 lò</div></div>
+      <div class="fc fc-rl-v"><div class="ft">RA LÒ (VND)</div><div class="fm" id="rlVnd">0 VND</div><div class="fd" id="rlVndSub">0 lò</div></div>
     </div>
   </section>
 </div>
+
 <script>
-const RN=170000,RU=150000,RL=900000,PK='cc_rl_v2_';
+const KEY_PFX='cham_cong_v2_',$=id=>document.getElementById(id);
+const RATE_NAM=170000,RATE_NU=150000,DEF_LO=900000;
+const KILNS=Array.from({length:20},(_,i)=>'L'+(i+1));
 if('serviceWorker'in navigator)addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-const $=id=>document.getElementById(id),pN=v=>{let n=parseFloat(String(v||'').trim().replace(',','.').replace(/[^\d.-]/g,''));return isNaN(n)?0:n};
-const fM=n=>Math.round(n||0).toLocaleString('en-US'),fD=n=>(Math.round((n||0)*100)/100).toString().replace('.',',');
+
+const pNum=v=>{let s=String(v||'').replace(/[^\d]/g,'');return s?parseInt(s,10):0};
+const pQty=v=>{let s=String(v||'').replace(',','.').replace(/[^\d.]/g,'');let n=parseFloat(s);return isNaN(n)?0:n};
+const fM=n=>Math.round(n||0).toLocaleString('en-US');
 const esc=s=>String(s||'').replace(/"/g,'&quot;');
-const now=new Date(),defM=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}`;
-let cur=defM,D=empty();$('mp').value=defM;
-function empty(){let c={},r={};for(let d=1;d<=31;d++){c[d]={nam:'',nu:'',ot:'',cur:'LAK',note:''};r[d]=[{k:'',w:'',p:RL,cur:'LAK',note:''}]}return{month:cur,chamCong:c,raLo:r}}
-function load(m){cur=m;let raw=localStorage.getItem(PK+m);D=empty();if(raw)try{let x=JSON.parse(raw);for(let d=1;d<=31;d++){if(x.chamCong?.[d])Object.assign(D.chamCong[d],x.chamCong[d]);if(Array.isArray(x.raLo?.[d])&&x.raLo[d].length)D.raLo[d]=x.raLo[d]}}catch(e){}let[y,mo]=m.split('-');$('hCC').textContent=`Bảng Chấm Công (${mo}/${y})`;$('hRL').textContent=`Bảng Ra Lò (${mo}/${y})`;rCC();rRL();sum()}
-function save(){localStorage.setItem(PK+cur,JSON.stringify(D));sum()}
-function sw(cc){$('sCC').classList.toggle('hide',!cc);$('sRL').classList.toggle('hide',!!cc);$('tCC').classList.toggle('active',!!cc);$('tRL').classList.toggle('active',!cc)}
-const cDay=r=>pN(r.nam)*RN+pN(r.nu)*RU+pN(r.ot);
-function rCC(){let h='';for(let d=1;d<=31;d++){let r=D.chamCong[d],t=cDay(r);h+=`<tr><td class="st">${String(d).padStart(2,'0')}</td><td class="cn"><input type="text" inputmode="decimal" placeholder="0" value="${esc(r.nam)}" oninput="uCC(${d},'nam',this.value)"/></td><td class="cn"><input type="text" inputmode="decimal" placeholder="0" value="${esc(r.nu)}" oninput="uCC(${d},'nu',this.value)"/></td><td class="co"><input type="text" inputmode="numeric" placeholder="0" value="${esc(r.ot)}" oninput="uCC(${d},'ot',this.value)"/></td><td class="cc"><select onchange="uCC(${d},'cur',this.value)"><option value="LAK"${r.cur=='LAK'?' selected':''}>LAK</option><option value="VND"${r.cur=='VND'?' selected':''}>VND</option></select></td><td class="ct" id="ct${d}">${t>0?fM(t):0}</td><td class="cg"><input type="text" placeholder="..." value="${esc(r.note)}" oninput="uCC(${d},'note',this.value)"/></td></tr>`}$('bCC').innerHTML=h}
-function uCC(d,f,v){D.chamCong[d][f]=v;let t=cDay(D.chamCong[d]);$('ct'+d).textContent=t>0?fM(t):0;save()}
-function kOpt(s){let o='<option value="">-- Lò --</option>';for(let i=1;i<=20;i++){let k='L'+i;o+=`<option value="${k}"${s==k?' selected':''}>${k}</option>`}return o}
-function rRL(){let h='';for(let d=1;d<=31;d++){D.raLo[d].forEach((x,i)=>{h+=`<tr><td class="st">${i?'':String(d).padStart(2,'0')}</td><td class="ck"><select onchange="uRL(${d},${i},'k',this.value)">${kOpt(x.k)}</select></td><td class="cw"><input type="text" placeholder="Tên người làm" value="${esc(x.w)}" oninput="uRL(${d},${i},'w',this.value)"/></td><td class="co"><input type="number" inputmode="numeric" value="${x.p}" oninput="uRL(${d},${i},'p',this.value)"/></td><td class="cc"><select onchange="uRL(${d},${i},'cur',this.value)"><option value="LAK"${x.cur=='LAK'?' selected':''}>LAK</option><option value="VND"${x.cur=='VND'?' selected':''}>VND</option></select></td><td class="cg"><input type="text" placeholder="..." value="${esc(x.note)}" oninput="uRL(${d},${i},'note',this.value)"/></td><td class="ca">${i?`<button class="bdel" onclick="dRL(${d},${i})">Xóa</button>`:`<button class="badd" onclick="aRL(${d})">+ Lò</button>`}</td></tr>`})}$('bRL').innerHTML=h}
-function uRL(d,i,f,v){D.raLo[d][i][f]=f=='p'?pN(v):v;save()}
-function aRL(d){D.raLo[d].push({k:'',w:'',p:RL,cur:'LAK',note:''});rRL();save()}
-function dRL(d,i){D.raLo[d].splice(i,1);rRL();save()}
-function sum(){let sn=0,su=0,ad=0,lC=0,vC=0,lR=0,vR=0,sk=0;for(let d=1;d<=31;d++){let r=D.chamCong[d],t=cDay(r);sn+=pN(r.nam);su+=pN(r.nu);if(t>0)ad++;r.cur=='VND'?vC+=t:lC+=t;(D.raLo[d]||[]).forEach(x=>{if(x.k||(x.w&&x.w.trim())){sk++;x.cur=='VND'?vR+=pN(x.p):lR+=pN(x.p)}})}$('sNam').textContent=fD(sn);$('sNu').textContent=fD(su);$('sK').textContent=sk+' lò';$('sD').textContent=ad+' ngày';$('lTot').textContent=fM(lC+lR)+' LAK';$('lDet').textContent=`Chấm công: ${fM(lC)} • Ra lò: ${fM(lR)}`;$('vTot').textContent=fM(vC+vR)+' VND';$('vDet').textContent=`Chấm công: ${fM(vC)} • Ra lò: ${fM(vR)}`}
-function clrCC(){if(!confirm('Xóa trắng chấm công tháng '+cur+'?'))return;for(let d=1;d<=31;d++)D.chamCong[d]={nam:'',nu:'',ot:'',cur:'LAK',note:''};rCC();save()}
-function clrRL(){if(!confirm('Xóa trắng ra lò tháng '+cur+'?'))return;for(let d=1;d<=31;d++)D.raLo[d]=[{k:'',w:'',p:RL,cur:'LAK',note:''}];rRL();save()}
-function dl(txt,name,type){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type}));a.download=name;a.click();URL.revokeObjectURL(a.href)}
-function exJ(){dl(JSON.stringify(D,null,2),`cham_cong_${cur}.json`,'application/json')}
-function imJ(e){let f=e.target.files[0];if(!f)return;let rd=new FileReader();rd.onload=ev=>{try{let x=JSON.parse(ev.target.result);if(x.chamCong&&x.raLo){if(x.month){cur=x.month;$('mp').value=cur}D=x;save();load(cur);alert('Nhập thành công!')}else alert('File sai định dạng!')}catch(err){alert('Không đọc được file!')}};rd.readAsText(f);e.target.value=''}
-function exC(){let L=['CHAM CONG '+cur,'Ngay,Nam,Nu,TangCa,Tien,ThanhTien,GhiChu'];for(let d=1;d<=31;d++){let r=D.chamCong[d];L.push(`${d},"${r.nam}","${r.nu}","${r.ot}",${r.cur},${cDay(r)},"${(r.note||'').replace(/"/g,'""')}"`)}L.push('','RA LO '+cur,'Ngay,Lo,NguoiLam,DonGia,Tien,GhiChu');for(let d=1;d<=31;d++)(D.raLo[d]||[]).forEach(x=>{if(x.k||x.w)L.push(`${d},"${x.k}","${(x.w||'').replace(/"/g,'""')}",${x.p},${x.cur},"${(x.note||'').replace(/"/g,'""')}"`)});dl('\uFEFF'+L.join('\n'),`cham_cong_${cur}.csv`,'text/csv;charset=utf-8;')}
-$('mp').onchange=e=>{if(e.target.value)load(e.target.value)};
-load(defM);
+const daysInM=ym=>{let[y,m]=ym.split('-').map(Number);return new Date(y,m,0).getDate()};
+const fmtYM=ym=>{let[y,m]=ym.split('-');return `${m}/${y}`};
+
+let curM=new Date().toISOString().slice(0,7);
+let D={month:curM,cc:[],rl:[]};
+
+function mkCC(ym){
+  let n=daysInM(ym),a=[];
+  for(let d=1;d<=n;d++)a.push({day:d,nam:'',nu:'',tc:'',cur:'LAK',note:''});
+  return a;
+}
+function mkRLRow(d){return{d:d||'',lo:'',name:'',price:fM(DEF_LO),cur:'LAK',note:''}}
+function mkRL(){let a=[];for(let i=0;i<8;i++)a.push(mkRLRow());return a}
+
+function sw(tp){
+  let isCC=tp==='cc';
+  $('sCC').classList.toggle('hide',!isCC);
+  $('sRL').classList.toggle('hide',isCC);
+  $('tCC').className=isCC?'active':'';
+  $('tRL').className=!isCC?'active':'';
+}
+
+function loadMonth(ym){
+  curM=ym;
+  $('mPick').value=ym;
+  let dm=daysInM(ym);
+  $('ccDays').textContent=dm;
+  $('ccSubMax').textContent=dm;
+  let mt=fmtYM(ym);
+  $('ccTitle').textContent=mt;
+  $('rlTitle').textContent=mt;
+  $('sumTitle').textContent=mt;
+
+  let raw=localStorage.getItem(KEY_PFX+ym);
+  if(raw){
+    try{
+      let x=JSON.parse(raw);
+      D={month:ym,cc:normCC(x.cc,ym),rl:normRL(x.rl,ym)};
+    }catch(e){D={month:ym,cc:mkCC(ym),rl:mkRL()}}
+  }else{
+    D={month:ym,cc:mkCC(ym),rl:mkRL()};
+  }
+  rCC();rRL();sum();
+}
+
+function normCC(arr,ym){
+  let dm=daysInM(ym),base=mkCC(ym);
+  if(!Array.isArray(arr))return base;
+  arr.forEach((o,idx)=>{
+    let d=o.day?(parseInt(o.day,10)):(idx+1);
+    if(d>=1&&d<=dm){
+      let tcN=pNum(o.tc);
+      base[d-1]={
+        day:d,
+        nam:o.nam!==undefined?String(o.nam):'',
+        nu:o.nu!==undefined?String(o.nu):'',
+        tc:tcN>0?fM(tcN):'',
+        cur:(o.cur==='VND'||o.cur==='vnd')?'VND':'LAK',
+        note:o.note||''
+      };
+    }
+  });
+  return base;
+}
+
+function normDate(s,ym){
+  if(!s)return'';
+  s=String(s).trim();
+  if(/^\d{4}-\d{2}-\d{2}$/.test(s))return s;
+  let m=s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  if(m)return `${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`;
+  if(/^\d{1,2}$/.test(s)&&ym)return `${ym}-${s.padStart(2,'0')}`;
+  return'';
+}
+
+function normRL(arr,ym){
+  if(!Array.isArray(arr)||!arr.length)return mkRL();
+  return arr.map(o=>{
+    let pr=pNum(o.price);
+    return{
+      d:normDate(o.d||o.day,ym),
+      lo:o.lo||'',
+      name:o.name||'',
+      price:fM(pr>0?pr:DEF_LO),
+      cur:(o.cur==='VND'||o.cur==='vnd')?'VND':'LAK',
+      note:o.note||''
+    };
+  });
+}
+
+function save(){localStorage.setItem(KEY_PFX+curM,JSON.stringify(D));sum()}
+function chMonth(ym){if(ym)loadMonth(ym)}
+
+function rCC(){
+  let h='';
+  D.cc.forEach((x,i)=>{
+    let dd=String(x.day).padStart(2,'0');
+    let nam=pQty(x.nam),nu=pQty(x.nu),tc=pNum(x.tc);
+    let tot=nam*RATE_NAM+nu*RATE_NU+tc;
+    let cur=x.cur==='VND'?'VND':'LAK';
+    h+=`<tr>`+
+      `<td class="st">${dd}</td>`+
+      `<td class="cq"><input type="text" inputmode="decimal" placeholder="0" value="${esc(x.nam)}" oninput="uCCQty(${i},'nam',this)"/></td>`+
+      `<td class="cq"><input type="text" inputmode="decimal" placeholder="0" value="${esc(x.nu)}" oninput="uCCQty(${i},'nu',this)"/></td>`+
+      `<td class="cm"><input type="text" inputmode="numeric" placeholder="0" value="${tc>0?fM(tc):''}" oninput="uCCTC(${i},this)"/></td>`+
+      `<td class="ccur"><select class="${cur==='VND'?'cur-vnd':'cur-lak'}" onchange="uCCCur(${i},this)"><option value="LAK"${cur==='LAK'?' selected':''}>LAK</option><option value="VND"${cur==='VND'?' selected':''}>VND</option></select></td>`+
+      `<td class="ct" id="cctot_${i}">${tot>0?fM(tot):'0'}</td>`+
+      `<td class="cnote"><input type="text" placeholder="..." value="${esc(x.note)}" oninput="uCC(${i},'note',this.value)"/></td>`+
+    `</tr>`;
+  });
+  $('bCC').innerHTML=h;
+}
+
+function updCCTot(i){
+  let x=D.cc[i];
+  let tot=pQty(x.nam)*RATE_NAM+pQty(x.nu)*RATE_NU+pNum(x.tc);
+  let el=$('cctot_'+i);
+  if(el)el.textContent=tot>0?fM(tot):'0';
+}
+function uCCQty(i,f,el){D.cc[i][f]=el.value;updCCTot(i);save()}
+function uCCTC(i,el){
+  let raw=el.value.replace(/[^\d]/g,'');
+  let fmt=raw?parseInt(raw,10).toLocaleString('en-US'):'';
+  el.value=fmt;
+  D.cc[i].tc=fmt;
+  updCCTot(i);
+  save();
+}
+function uCCCur(i,el){
+  D.cc[i].cur=el.value==='VND'?'VND':'LAK';
+  el.className=D.cc[i].cur==='VND'?'cur-vnd':'cur-lak';
+  save();
+}
+function uCC(i,f,v){D.cc[i][f]=v;save()}
+function clrCC(){
+  if(!confirm(`Xóa trắng bảng Chấm Công tháng ${fmtYM(curM)}?`))return;
+  D.cc=mkCC(curM);rCC();save();
+}
+
+function rRL(){
+  let h='';
+  D.rl.forEach((x,i)=>{
+    let pr=pNum(x.price)||DEF_LO;
+    let cur=x.cur==='VND'?'VND':'LAK';
+    let opts='<option value="">-- Lò --</option>'+KILNS.map(k=>`<option value="${k}"${x.lo===k?' selected':''}>${k}</option>`).join('');
+    h+=`<tr>`+
+      `<td class="st">${i+1}</td>`+
+      `<td class="cd"><input type="date" value="${esc(x.d)}" onchange="uRL(${i},'d',this.value)"/></td>`+
+      `<td class="clo"><select onchange="uRL(${i},'lo',this.value)">${opts}</select></td>`+
+      `<td class="cnm"><input type="text" placeholder="Tên người làm" value="${esc(x.name)}" oninput="uRL(${i},'name',this.value)"/></td>`+
+      `<td class="cm"><input type="text" inputmode="numeric" placeholder="900,000" value="${fM(pr)}" oninput="uRLPrice(${i},this)"/></td>`+
+      `<td class="ccur"><select class="${cur==='VND'?'cur-vnd':'cur-lak'}" onchange="uRLCur(${i},this)"><option value="LAK"${cur==='LAK'?' selected':''}>LAK</option><option value="VND"${cur==='VND'?' selected':''}>VND</option></select></td>`+
+      `<td class="cnote"><input type="text" placeholder="..." value="${esc(x.note)}" oninput="uRL(${i},'note',this.value)"/></td>`+
+      `<td class="ca ca-col"><button class="baddLo" title="Thêm lò ngay bên dưới cùng ngày" onclick="insRLAfter(${i})">+ Lò</button><button class="bdel" onclick="delRL(${i})">Xóa</button></td>`+
+    `</tr>`;
+  });
+  $('bRL').innerHTML=h;
+}
+
+function uRL(i,f,v){D.rl[i][f]=v;save()}
+function uRLPrice(i,el){
+  let raw=el.value.replace(/[^\d]/g,'');
+  let fmt=raw?parseInt(raw,10).toLocaleString('en-US'):'';
+  el.value=fmt;
+  D.rl[i].price=fmt;
+  save();
+}
+function uRLCur(i,el){
+  D.rl[i].cur=el.value==='VND'?'VND':'LAK';
+  el.className=D.rl[i].cur==='VND'?'cur-vnd':'cur-lak';
+  save();
+}
+function addRL(){D.rl.push(mkRLRow());rRL();save()}
+function insRLAfter(i){
+  let sameDate=D.rl[i].d||'';
+  let sameCur=D.rl[i].cur||'LAK';
+  D.rl.splice(i+1,0,{d:sameDate,lo:'',name:'',price:fM(DEF_LO),cur:sameCur,note:''});
+  rRL();save();
+}
+function delRL(i){
+  if(D.rl.length<=1){D.rl[0]=mkRLRow()}else{D.rl.splice(i,1)}
+  rRL();save();
+}
+function clrRL(){
+  if(!confirm(`Xóa trắng bảng Ra Lò tháng ${fmtYM(curM)}?`))return;
+  D.rl=mkRL();rRL();save();
+}
+
+function sum(){
+  let ccL=0,ccV=0,namL=0,nuL=0,tcL=0,namV=0,nuV=0,tcV=0;
+  D.cc.forEach(x=>{
+    let nam=pQty(x.nam),nu=pQty(x.nu),tc=pNum(x.tc);
+    let tot=nam*RATE_NAM+nu*RATE_NU+tc;
+    if(x.cur==='VND'){ccV+=tot;namV+=nam;nuV+=nu;tcV+=tc}
+    else{ccL+=tot;namL+=nam;nuL+=nu;tcL+=tc}
+  });
+  let rlL=0,rlV=0,cL=0,cV=0;
+  D.rl.forEach(x=>{
+    let active=x.lo||x.name.trim()||x.d;
+    if(active){
+      let pr=pNum(x.price)||DEF_LO;
+      if(x.cur==='VND'){rlV+=pr;cV++}else{rlL+=pr;cL++}
+    }
+  });
+  $('ccLak').textContent=fM(ccL)+' LAK';
+  $('ccLakSub').textContent=`Nam: ${Number(namL.toFixed(1))} • Nữ: ${Number(nuL.toFixed(1))} • TC: ${fM(tcL)}`;
+  $('ccVnd').textContent=fM(ccV)+' VND';
+  $('ccVndSub').textContent=`Nam: ${Number(namV.toFixed(1))} • Nữ: ${Number(nuV.toFixed(1))} • TC: ${fM(tcV)}`;
+  $('rlLak').textContent=fM(rlL)+' LAK';
+  $('rlLakSub').textContent=`${cL} lò`;
+  $('rlVnd').textContent=fM(rlV)+' VND';
+  $('rlVndSub').textContent=`${cV} lò`;
+  $('rlCntTop').textContent=cL+cV;
+}
+
+async function dl(txt,name,type){
+  const cap=window.Capacitor;
+  if(cap&&cap.isNativePlatform&&cap.isNativePlatform()){
+    try{
+      const{Filesystem,Share}=cap.Plugins;
+      const res=await Filesystem.writeFile({path:name,data:txt,directory:'DOCUMENTS',encoding:'utf8'});
+      if(Share&&Share.share){
+        await Share.share({title:name,url:res.uri,dialogTitle:'Lưu hoặc chia sẻ '+name});
+      }else{
+        alert('Đã lưu file vào Documents/'+name);
+      }
+    }catch(e){
+      alert('Lỗi xuất file: '+(e.message||e));
+    }
+    return;
+  }
+  let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type}));a.download=name;a.click();URL.revokeObjectURL(a.href);
+}
+function exJ(){dl(JSON.stringify(D,null,2),`cham_cong_ra_lo_${curM}.json`,'application/json')}
+function imJ(e){
+  let f=e.target.files[0];if(!f)return;
+  let rd=new FileReader();
+  rd.onload=ev=>{
+    try{
+      let x=JSON.parse(ev.target.result);
+      let ym=x.month||curM;
+      D={month:ym,cc:normCC(x.cc,ym),rl:normRL(x.rl,ym)};
+      curM=ym;$('mPick').value=ym;
+      save();loadMonth(ym);alert('Nhập thành công!');
+    }catch(err){alert('Không đọc được file!')}
+  };
+  rd.readAsText(f);e.target.value='';
+}
+function exC(){
+  let L=['BANG CHAM CONG '+fmtYM(curM),'Ngay,CongNam,CongNu,TienTangCa,LoaiTien,ThanhTien,GhiChu'];
+  D.cc.forEach(x=>{
+    let nam=pQty(x.nam),nu=pQty(x.nu),tc=pNum(x.tc);
+    let tot=nam*RATE_NAM+nu*RATE_NU+tc;
+    if(tot>0||x.note.trim()){
+      L.push(`${x.day},${nam},${nu},${tc},${x.cur},${Math.round(tot)},"${(x.note||'').replace(/"/g,'""')}"`);
+    }
+  });
+  L.push('');
+  L.push('BANG RA LO '+fmtYM(curM));
+  L.push('STT,Ngay,TenLo,TenNguoiLam,DonGia,LoaiTien,GhiChu');
+  D.rl.forEach((x,i)=>{
+    if(x.d||x.lo||x.name.trim()||x.note.trim()){
+      L.push(`${i+1},"${x.d}","${x.lo}","${(x.name||'').replace(/"/g,'""')}",${pNum(x.price)||DEF_LO},${x.cur},"${(x.note||'').replace(/"/g,'""')}"`);
+    }
+  });
+  dl('\uFEFF'+L.join('\n'),`cham_cong_ra_lo_${curM}.csv`,'text/csv;charset=utf-8;');
+}
+
+loadMonth(curM);
 </script>
 </body>
 </html>
